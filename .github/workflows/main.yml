@@ -1,0 +1,16 @@
+name: Inputs demo
+on:
+  workflow_dispatch:
+    inputs:
+      username:                 # the question
+        description: "Your name"
+        type: string
+        default: "Friend"
+
+jobs:
+  greet:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "Hello $NAME"
+        env:
+          NAME: ${{ inputs.username }}    # your answer
