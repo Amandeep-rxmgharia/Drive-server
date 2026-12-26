@@ -7,7 +7,4 @@ jobs:
     steps:
       - name: Make tea
         id: kitchen                                    # 1. name the step
-        run: echo "drink=tea" >> "$GITHUB_OUTPUT"      # 2. write the note
-
-      - name: Serve
-        run: echo "Serving ${{ toJson(steps.kitchen) }}"   # 3. read the note
+        run: echo "drink=tea"  # 3. read the note
